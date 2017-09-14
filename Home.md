@@ -1,1 +1,4 @@
-Welcome to the git-intro-workshop5-pyladies wiki!
+# Reminders for Workshop
+
+* review account options and set up
+
