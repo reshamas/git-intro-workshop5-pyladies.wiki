@@ -1,3 +1,0 @@
-## Reminders for Git Workshop
-* 
-* 
